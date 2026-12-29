@@ -4,8 +4,3 @@ header .brand { margin-right: auto; font-weight: 700; }
 .cart { display: grid; place-items: center; width: 44px; height: 44px; }
 main li { padding: 6px 0; }
 .price-note { color: #aaa; }
-
-/* verimendo start: tested and approved color changes. Leave this block at the end of the file. */
-/* verimendo ship_wmmFVk4YOPZs item_cVlAgFhJ7RLH */
-p.price-note { color: #757575 !important; }
-/* verimendo end */
