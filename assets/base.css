@@ -1,0 +1,6 @@
+body { margin: 0 auto; max-width: 860px; padding: 24px; font: 16px/1.5 sans-serif; color: #222; background: #fff; }
+header { display: flex; align-items: center; gap: 24px; }
+header .brand { margin-right: auto; font-weight: 700; }
+.cart { display: grid; place-items: center; width: 44px; height: 44px; }
+main li { padding: 6px 0; }
+.price-note { color: #aaa; }
